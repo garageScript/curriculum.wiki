@@ -1,1 +1,1 @@
-Welcome to the curriculum wiki!
+Look at the sidebar on the right to select the relevant lessons -->
