@@ -49,8 +49,7 @@ Plug 'neoclide/coc.nvim', {'branch': 'release'}
 " AFTERWARDS!!!!
 " RUN IN VIM----
 " :CocInstall coc-tsserver coc-json coc-html coc-css
-" :CocInstall coc-eslint
-" :CocInstall coc-prettier
+" :CocInstall coc-eslint coc-prettier
 
 " Color themes
 Plug 'itchyny/lightline.vim'
