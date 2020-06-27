@@ -7,6 +7,10 @@ Vim config
 2. Copy / paste the config below to `~/.vimrc`
 3. Close vim, then open vim again. 
 4. Run `:PlugInstall`
+5. Run `:CocInstall coc-tsserver coc-json coc-html coc-css`
+6. Run `:CocInstall coc-eslint coc-prettier`
+7. Copy the config below to `~/.vim/coc-settings.json`
+8. Close vim and reopen!
 
 `~/.vimrc`
 ```
