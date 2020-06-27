@@ -134,6 +134,7 @@ set cindent         "Like smartindent, but stricter and more customisable
     "typescriptreact"
   ],
   "tsserver.formatOnType": true,
-  "coc.preferences.formatOnType": true
+  "coc.preferences.formatOnType": true,
+  "javascript.validate.enable": false
 }
 ```
