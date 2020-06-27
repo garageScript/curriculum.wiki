@@ -1,3 +1,13 @@
+# Intro
+
+Vim config
+
+# Steps
+1. Install [vim plug](https://github.com/junegunn/vim-plug)
+2. Copy / paste the config below to `~/.vimrc`
+3. Close vim, then open vim again. 
+4. Run `:PlugInstall`
+
 ```
 " Specify a directory for plugins
 " - For Neovim: stdpath('data') . '/plugged'
