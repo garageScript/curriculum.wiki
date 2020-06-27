@@ -8,6 +8,7 @@ Vim config
 3. Close vim, then open vim again. 
 4. Run `:PlugInstall`
 
+`~/.vimrc`
 ```
 " Specify a directory for plugins
 " - For Neovim: stdpath('data') . '/plugged'
@@ -121,4 +122,18 @@ set autoindent      "Keep indentation from previous line
 set smartindent     "Automatically inserts indentation in some cases
 set cindent         "Like smartindent, but stricter and more customisable
 " --- end --- Tabs vs spaces
+```
+
+`~/.vim/coc-settings.json`
+```
+{
+  "coc.preferences.formatOnSaveFiletypes": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "tsserver.formatOnType": true,
+  "coc.preferences.formatOnType": true
+}
 ```
