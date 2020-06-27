@@ -4,6 +4,7 @@ Vim config
 
 # Steps
 1. Install [vim plug](https://github.com/junegunn/vim-plug)
+2. Open `~/.vimrc` file. Set paste mode `:set paste`
 2. Copy / paste the config below to `~/.vimrc`
 3. Close vim, then open vim again. 
 4. Run `:PlugInstall`
@@ -107,6 +108,13 @@ endfunction
 " DEBUGGING -
 " <tab> could be remapped by another plugin, use :verbose imap <tab> to check if it's mapped as expected.
 " --- end --- COC Settings
+
+" --- start --- LeaderF - used for jumping between files
+" https://github.com/Yggdroot/LeaderF
+
+" Change shortcut to ctrl - p
+let g:Lf_ShortcutF = '<C-P>'
+" --- end --- LeaderF
 
 " ---------------- END PLUGIN RELATED SECTION ------------
 " ------------------------------------------------------
