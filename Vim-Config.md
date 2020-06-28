@@ -19,6 +19,8 @@ Vim config
 * Jumping between windows - No need a `CTRL-w` prefix. Just `CTRL-h` to go to left window, `jkl` for the other directions.
 * There are no `swp` files. Make sure you `commit` your code frequently (as you should be doing)
 
+--- 
+
 `~/.vimrc`
 ```
 " Specify a directory for plugins
