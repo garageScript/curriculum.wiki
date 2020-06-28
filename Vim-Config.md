@@ -6,12 +6,18 @@ Vim config
 1. Install [vim plug](https://github.com/junegunn/vim-plug)
 2. Open `~/.vimrc` file. Set paste mode `:set paste`
 2. Copy / paste the config below to `~/.vimrc`
-3. Close vim, then open vim again. 
+3. Reload your new configs by running `:source ~/.vimrc` 
 4. Run `:PlugInstall`
 5. Run `:CocInstall coc-tsserver coc-json coc-html coc-css`
 6. Run `:CocInstall coc-eslint coc-prettier`
 7. Copy the config below to `~/.vim/coc-settings.json`
 8. Close vim and reopen!
+
+# Important Disclaimers
+* `leader` key is set to `,` and only usable in normal mode.
+* Paste toggle is set to `CTRL-Z`. To paste content without auto indent, type `ctrl-z` to go into paste mode. After pasting, type `ctrl-z` again to go back to nopaste (default) mode.
+* Jumping between windows - No need a `CTRL-w` prefix. Just `CTRL-h` to go to left window, `jkl` for the other directions.
+* There are no `swp` files. Make sure you `commit` your code frequently (as you should be doing)
 
 `~/.vimrc`
 ```
@@ -46,6 +52,7 @@ Plug 'leafgarland/typescript-vim'
 Plug 'peitalin/vim-jsx-typescript'
 Plug 'styled-components/vim-styled-components', { 'branch': 'main' }
 Plug 'jparise/vim-graphql'
+Plug 'mattn/emmet-vim'
 
 Plug 'Yggdroot/LeaderF', { 'do': './install.sh' }
 
@@ -134,6 +141,28 @@ set autoindent      "Keep indentation from previous line
 set smartindent     "Automatically inserts indentation in some cases
 set cindent         "Like smartindent, but stricter and more customisable
 " --- end --- Tabs vs spaces
+
+" change the mapleader from \ to ,
+let mapleader=","
+
+" Key for toggling paste
+set pastetoggle=<c-z>
+
+" Allow you to scroll using mouse scroll wheel
+set mouse=a
+
+" Source - https://vim.fandom.com/wiki/Switch_between_Vim_window_splits_easily
+set wmw=0           " do not display current line of each minimized file
+nmap <c-h> <c-w>h
+nmap <c-l> <c-w>l
+nmap <c-j> <c-w>j
+nmap <c-k> <c-w>k
+
+set noswapfile      " No swap files
+
+" enable incremental search in vim
+set incsearch
+set hlsearch " Highlight all search results
 ```
 
 `~/.vim/coc-settings.json`
