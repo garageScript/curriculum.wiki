@@ -19,6 +19,12 @@ Vim config
 * Jumping between windows - No need a `CTRL-w` prefix. Just `CTRL-h` to go to left window, `jkl` for the other directions.
 * There are no `swp` files. Make sure you `commit` your code frequently (as you should be doing)
 
+# Common usage
+* Emmet Plugin
+  * Type `h1`. To autocomplete the tag, type `CTRLY,` (control y and then ,).
+* Leader F - `Ctrlp` to open up file search to navigate between files quickly
+  * `ctrl]` to vertical split the search result
+
 --- 
 
 `~/.vimrc`
