@@ -2,6 +2,10 @@
 
 Vim config
 
+# SYSTEM INFO
+* For OSX users:
+  * Make sure you are using [iterm2](https://iterm2.com/). This terminal supports true colors, which renders the UI more clearly and is better for your eyes. The default mac terminal does not support true colors.
+
 # Steps
 1. Install [vim plug](https://github.com/junegunn/vim-plug)
 2. Open `~/.vimrc` file. Set paste mode `:set paste`
