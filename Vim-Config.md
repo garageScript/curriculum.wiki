@@ -65,8 +65,7 @@ Plug 'peitalin/vim-jsx-typescript'
 Plug 'styled-components/vim-styled-components', { 'branch': 'main' }
 Plug 'jparise/vim-graphql'
 Plug 'mattn/emmet-vim'
-
-Plug 'Yggdroot/LeaderF', { 'do': './install.sh' }
+Plug 'ctrlpvim/ctrlp.vim'
 
 " COC
 " Use release branch (recommend)
@@ -128,12 +127,16 @@ endfunction
 " <tab> could be remapped by another plugin, use :verbose imap <tab> to check if it's mapped as expected.
 " --- end --- COC Settings
 
-" --- start --- LeaderF - used for jumping between files
-" https://github.com/Yggdroot/LeaderF
+" --- start --- ctrlp Settings to search for files using ripgrep if available
+" https://github.com/BurntSushi/ripgrep
+if executable('rg')
+  let g:ctrlp_user_command = 'rg %s --files --hidden --color=never --glob ""'
+endif
 
-" Change shortcut to ctrl - p
-let g:Lf_ShortcutF = '<C-P>'
-" --- end --- LeaderF
+" Files to ignore
+set wildignore+=*/tmp/*,*.so,*.swp,*.zip     " Linux/MacOSX
+set wildignore+=*\\tmp\\*,*.swp,*.zip,*.exe  " Windows
+" --- end --- ctrlp Settings
 
 " ---------------- END PLUGIN RELATED SECTION ------------
 " ------------------------------------------------------
