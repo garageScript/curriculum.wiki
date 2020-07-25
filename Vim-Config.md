@@ -9,6 +9,9 @@ Vim config
   * `sudo add-apt-repository ppa:jonathonf/vim`
   * `sudo apt update`
   * `sudo apt install vim`
+* Make sure you have the following programs installed:
+  * [ripgrep](https://github.com/BurntSushi/ripgrep) - used for fast searching
+    * May have to [install rust first](https://www.rust-lang.org/tools/install) to get the lastest version of ripgrep
 # Steps
 1. Install [vim plug](https://github.com/junegunn/vim-plug)
 2. Open `~/.vimrc` file. Set paste mode `:set paste`
