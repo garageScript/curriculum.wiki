@@ -13,6 +13,9 @@ Vim config
   * [ripgrep](https://github.com/BurntSushi/ripgrep) - used for fast searching
     * May have to [install rust first](https://www.rust-lang.org/tools/install) to get the lastest version of ripgrep
     * Also needs `sudo apt install build-essential` to avoid `linker cc` errors during installation.
+* Install NodeJS. 
+  * Ubuntu Users: `curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -`
+    * replace `setup_14` with current major version 
 # Steps
 1. Install [vim plug](https://github.com/junegunn/vim-plug)
 2. Open `~/.vimrc` file. Set paste mode `:set paste`
