@@ -11,7 +11,7 @@ Vim config
   * `sudo apt install vim`
 * Make sure you have the following programs installed:
   * [ripgrep](https://github.com/BurntSushi/ripgrep) - used for fast searching
-    * May have to [install rust first](https://www.rust-lang.org/tools/install) to get the lastest version of ripgrep
+    * Should [install rust first](https://www.rust-lang.org/tools/install) to get the lastest version of ripgrep via `cargo install ripgrep`
     * Also needs `sudo apt install build-essential` to avoid `linker cc` errors during installation.
 * Install NodeJS. 
   * Ubuntu Sudo: `curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -`
