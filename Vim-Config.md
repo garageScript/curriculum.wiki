@@ -14,6 +14,7 @@ Vim config
     * Should [install rust first](https://www.rust-lang.org/tools/install) to get the lastest version of ripgrep via `cargo install ripgrep`
     * Also needs `sudo apt install build-essential` to avoid `linker cc` errors during installation.
 * Install NodeJS. 
+  * Pro tip: Install nodejs as root directly, don't install `nvm` on root user.
   * Ubuntu Sudo: `curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -`
   * All else: Install [nvm](https://github.com/nvm-sh/nvm) then run `nvm i 14` (replace 14 with major version)
     * replace `setup_14` with current major version 
