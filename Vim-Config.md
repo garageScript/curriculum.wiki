@@ -120,6 +120,10 @@ syntax on
 colorscheme onedark
 " --- END --- Onedark color scheme
 
+" --- start --- NerdTree Settings
+map <C-n> :NERDTreeToggle<CR>
+" --- END --- NerdTree
+
 " --- start --- COC Settings
 " https://github.com/neoclide/coc.nvim/wiki/Completion-with-sources
 
