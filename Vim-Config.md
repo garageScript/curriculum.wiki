@@ -146,7 +146,7 @@ endfunction
 " --- start --- ctrlp Settings to search for files using ripgrep if available
 " https://github.com/BurntSushi/ripgrep
 if executable('rg')
-  let g:ctrlp_user_command = 'rg %s --files --hidden --color=never --glob ""'
+  let g:ctrlp_user_command = 'rg %s --files --hidden --color=never --glob=!locales/*'
 endif
 
 " Files to ignore
