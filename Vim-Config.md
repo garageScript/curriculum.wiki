@@ -37,9 +37,9 @@ Vim config
 
 # Common usage
 * Emmet Plugin
-  * Type `h1`. To autocomplete the tag, type `CTRLY,` (control y and then ,).
-* Leader F - `Ctrlp` to open up file search to navigate between files quickly
-  * `ctrl]` to vertical split the search result
+  * Type `h1`. To autocomplete the tag, type `ctrl-Y,` (control y and then ,).
+* Leader F - `ctrl-p` to open up file search to navigate between files quickly
+  * `ctrl-v` to vertical split the search result
 
 --- 
 
