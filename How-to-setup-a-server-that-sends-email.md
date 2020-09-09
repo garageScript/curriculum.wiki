@@ -215,6 +215,7 @@ Summary of the steps I took
 * Confired `A` and `MX` records
 
 **Server Provider**
+* Got a server
 * Reverse DNS Record
 
 **Server**
@@ -222,3 +223,5 @@ Summary of the steps I took
 * Generate DKIM public / private key
 * Setup `opendkim` to use generated private key
 * Install and setup `sendmail` to use `opendkim` server
+
+If there are necessary edits and information to be improved, please add a comment: https://github.com/garageScript/curriculum/issues/353
