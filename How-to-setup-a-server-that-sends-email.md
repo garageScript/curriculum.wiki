@@ -56,6 +56,8 @@ Now that my server is all mapped correctly to the domain, I need to make sure `s
 2. Edit hostname file to reflect the new name: `/etc/hostname`
 3. Restart: `hostnamectl`
 
+Lastly, I added `smtp.m8l.me` to this file: `/etc/mail/local-host-names`. 
+
 ### spf
 
 When my server sends an email to gmail servers, they will first do a reverse dns lookup from my server's ip address to get the domain name. With this domain name gmail servers will look up my domain name's `spf` info to verify that my server has the permission to send email on behalf of that domain name.
@@ -190,8 +192,33 @@ To do this, I add a `TXT` record in my domain name's DNS records.
 * `p=reject;pct=100` - Reject 100% of all emails that are trying to impersonate my domain name.
 * `mailto:alessandro.reichert@ethereal.email` - Send aggregated reports of how many emails were rejected to `alessandro.reichert@ethereal.email`
 
-# Conclusion
+Now that I have the key components of an email configured, it is time to test it.
+
+## Debugging
+
+To make sure `opendkim` is configured correctly, I tailed `dkim` logs:
+
+```
+sudo tail -f /var/log/syslog | grep -i dkim
+```
 
 To check if I had specified everything correctly, I searched for `email deliverability test` (this is a key word) that helps me verify my records. The easiest and did not require any signups is [www.mail-tester.com](https://www.mail-tester.com/). I sent an email to the provided address and got a `8.9/10` on my report!  
 
 Clicking on each section would tell you how what you configured incorrectly and why. 
+
+# Conclusion
+
+Summary of the steps I took
+
+**DNS**
+* Configured `TXT` record for `spf`, `dkim`, `dmarc`.
+* Confired `A` and `MX` records
+
+**Server Provider**
+* Reverse DNS Record
+
+**Server**
+* Configured hostname
+* Generate DKIM public / private key
+* Setup `opendkim` to use generated private key
+* Install and setup `sendmail` to use `opendkim` server
