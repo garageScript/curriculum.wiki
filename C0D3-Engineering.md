@@ -10,7 +10,7 @@ This page will document engineering relevant information.
 Here are the products that students have built in the past:
 * [Llip.io - 2017 (Deprecated)](https://llip.io/) - Language learning mobile app. What makes this app different is that instead of flashcards generating static content, it actually generates conjugated words. For example, instead of `to run` you'll see flashcards showing `running` or `ran`. The generation library is also capable of generating sentences.
   * [Conjugator Library](https://github.com/llipio/conjugator) - used to power conjugation in for different languages.
-* [C0d3.com](https://www.c0d3.com/) - Coding curriculum for students. We use our own curriculum to make sure all our engineers could "speak the same language" when they join the engineering team.
+* [C0D3.com](https://www.c0d3.com/) - Coding curriculum for students. We use our own curriculum to make sure all our engineers could "speak the same language" when they join the engineering team.
   * [C0D3 CLI](https://github.com/garageScript/c0d3-cli) - CLI for c0d3 challenge submissions
   * [C0D3 Curriculum](https://github.com/garageScript/curriculum) - Contains challenge and tests.
 
