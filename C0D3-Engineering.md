@@ -33,4 +33,4 @@ We value [Amazon's Leadership Principles](https://www.amazon.jobs/en/principles)
 13. **Have Backbone; Disagree and Commit** - Leaders are obligated to respectfully challenge decisions when they disagree, even when doing so is uncomfortable or exhausting. Leaders have conviction and are tenacious. They do not compromise for the sake of social cohesion. Once a decision is determined, they commit wholly.
 14. **Deliver Results** - Leaders focus on the key inputs for their business and deliver them with the right quality and in a timely fashion. Despite setbacks, they rise to the occasion and never settle.
 
-Think you know these principles? Make sure you have answers to [these questions]() to prove it!
+Think you know these principles? Make sure you have answers to [these questions](https://github.com/garageScript/curriculum/wiki/Leadership-Principles-Questions) to prove it!
