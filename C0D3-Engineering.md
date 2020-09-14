@@ -9,7 +9,7 @@ This page will document engineering relevant information.
 # Journey
 * Make sure you pick [from our existing products](https://github.com/garageScript/curriculum/wiki#products) and make sure engineering knows which product you plan to work on. 
 * Every product should have an engineering wiki for onboarding specific to the product. If there isn't, create one! Your first task when you join any engineering team is to improve documentation (this task never ends, you should always do your part to improve documentation).
-* For the product you work on, make sure to review pull requests every day. This is the best way to engage with engineering to learn more about the product and understand what goes on. 
+* For the product you work on, make sure to review pull requests every day. This is the best way to engage with engineering to learn more about the product and understand what goes on. [Example Pull Request 1](https://github.com/garageScript/c0d3-app/pull/377) and [Example Pull Request 2](https://github.com/garageScript/myProxy/pull/379)
   * Reviewing Pull Request - First read the description to understand what it does. If it doesn't make sense, ask. Then think about how you would implement the feature / issue. Then look at the code changes and compare the implementation with what you would have done. This should open up a few opportunities for discussions with the author. Discuss, talk, and then approve the pull request or suggest changes.
 * Go through the issue list for your project and see if there are any bugs you can pickup! If you don't understand an issue, ask about it! When joining a new team, the best way to get your feet wet is to solve a few bugs.
 * Once you have solved a few issues and are ready to build your own feature, make sure to write a design doc for every feature. Checkout [Example 1](https://github.com/garageScript/myProxy/issues/382) and [Example 2](https://github.com/garageScript/c0d3-app/issues/394)
@@ -18,6 +18,7 @@ This page will document engineering relevant information.
 * Show up for weekly sprint planning for your product. If the time does not work for you, work with the team to propose a new time.
 * Communicate. Make sure you follow the leadership principles below. If you are interviewing with other companies or need some time off, make sure to let the engineering team know so urgent features could be picked up by someone else. 
 * Before building features, write a design doc (Examples above)
+* Small Pull Requests. Make sure your pull requests are small and easy to read. If your feature is complex, you must break it down into parts. Here's an example [of part 1 of a 3 part pull request](https://github.com/garageScript/c0d3-app/pull/223). We have never seen a pull request that is *too small* but too many pull requests that are too big. If it is too big, it may be hard for someone to allocate a few hours to review your code so your code may never get merged in. If you need help breaking down your pull requests, ask!
  
 # Leadership Principles
 
