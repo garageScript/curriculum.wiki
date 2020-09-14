@@ -5,4 +5,4 @@
 # [Engineering](https://github.com/garageScript/curriculum/wiki/C0D3-Engineering)
 
 # Tutorials
-* [How to send emails from your server using sendmail](https://github.com/garageScript/curriculum/issues/353)
+* [How to setup a server that sends emails using sendmail](https://github.com/garageScript/curriculum/issues/353)
