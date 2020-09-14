@@ -6,6 +6,19 @@ This page will document engineering relevant information.
 * JS0-JS6 Completion.
 * Unanimous c0d3 engineering team approval: While you are going through JS0 - JS6, make sure you are helping other students, reviewing submissions, and asking questions. This is what we use to evaluate if we want to work with you.
 
+# Journey
+* Make sure you pick [from our existing products](https://github.com/garageScript/curriculum/wiki#products) and make sure engineering knows which product you plan to work on. 
+* Every product should have an engineering wiki for onboarding specific to the product. If there isn't, create one! Your first task when you join any engineering team is to improve documentation (this task never ends, you should always do your part to improve documentation).
+* For the product you work on, make sure to review pull requests every day. This is the best way to engage with engineering to learn more about the product and understand what goes on. 
+  * Reviewing Pull Request - First read the description to understand what it does. If it doesn't make sense, ask. Then think about how you would implement the feature / issue. Then look at the code changes and compare the implementation with what you would have done. This should open up a few opportunities for discussions with the author. Discuss, talk, and then approve the pull request or suggest changes.
+* Go through the issue list for your project and see if there are any bugs you can pickup! If you don't understand an issue, ask about it! When joining a new team, the best way to get your feet wet is to solve a few bugs.
+* Once you have solved a few issues and are ready to build your own feature, make sure to write a design doc for every feature. Checkout [Example 1](https://github.com/garageScript/myProxy/issues/382) and [Example 2](https://github.com/garageScript/c0d3-app/issues/394)
+
+# Expectations
+* Show up for weekly sprint planning for your product. If the time does not work for you, work with the team to propose a new time.
+* Communicate. Make sure you follow the leadership principles below. If you are interviewing with other companies or need some time off, make sure to let the engineering team know so urgent features could be picked up by someone else. 
+* Before building features, write a design doc (Examples above)
+ 
 # Leadership Principles
 
 We value [Amazon's Leadership Principles](https://www.amazon.jobs/en/principles). Memorize them, they are ordered by priority. 
