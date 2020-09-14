@@ -17,6 +17,9 @@ First you go through our bootcamp that has 7 lessons, JS0-JS6. After you complet
 Here are the products that students have built in the past:
 * [Llip.io - 2017 (Deprecated)](https://llip.io/) - Language learning mobile app. What makes this app different is that instead of flashcards generating static content, it actually generates conjugated words. For example, instead of `to run` you'll see flashcards showing `running` or `ran`. The generation library is also capable of generating sentences.
   * [Conjugator Library](https://github.com/llipio/conjugator) - used to power conjugation in for different languages.
-* [C0D3.com](https://www.c0d3.com/) - Coding curriculum for students. We use our own curriculum to make sure all our engineers could "speak the same language" when they join the engineering team.
+* [C0D3.com - 2018](https://www.c0d3.com/) - Coding curriculum for students. We use our own curriculum to make sure all our engineers could "speak the same language" when they join the engineering team.
   * [C0D3 CLI](https://github.com/garageScript/c0d3-cli) - CLI for c0d3 challenge submissions
   * [C0D3 Curriculum](https://github.com/garageScript/curriculum) - Contains challenge and tests.
+* [freedomains.dev - 2019](https://freedomains.dev/) - Free website to deploy your applications. Unlike [heroku](https://www.heroku.com/), freedomains.dev lets you deploy without having to create an account.
+  * [MyProxy](https://github.com/garageScript/myproxy) - Open source nginx alternative that does way more than nginx. It helps you mine an ssl certificate, sets up https and routing for your domains automatically, and allows you to run multiple applications on one server.
+* [learndatabases.dev - 2020](https://learndatabases.dev/) - A website to get access to different databases and learn about each of them.
