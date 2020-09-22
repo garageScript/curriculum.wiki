@@ -14,6 +14,8 @@ This page will document engineering relevant information.
 * Go through the issue list for your project and see if there are any bugs you can pickup! If you don't understand an issue, ask about it! When joining a new team, the best way to get your feet wet is to solve a few bugs.
 * Once you have solved a few issues and are ready to build your own feature, make sure to write a design doc for every feature. Checkout [Example 1](https://github.com/garageScript/myProxy/issues/382) and [Example 2](https://github.com/garageScript/c0d3-app/issues/394)
 
+[Steps for sending your first Pull Request](https://github.com/garageScript/curriculum/wiki/Engineering-Workflow)
+
 # Expectations
 * Show up for weekly sprint planning for your product. If the time does not work for you, work with the team to propose a new time.
 * Communicate. Make sure you follow the leadership principles below. If you are interviewing with other companies or need some time off, make sure to let the engineering team know so urgent features could be picked up by someone else. 
