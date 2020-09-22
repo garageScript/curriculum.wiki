@@ -51,4 +51,10 @@ After you have the code running on your local machine, pick an issue to work on.
 3. `git commit -m "closes #389 - adds a lessons api"` - When you create a commit, make sure you have an action `closes` or `updates` and the issue number, then a brief description of what your commit does.
 4. `git push origin f1` - Push your changes to your fork!
 
-Go to the upstream url, and create a pull request from your fork's `f1` branch to upstream's master branch.
+Go to the upstream url, and create a pull request from your fork's `f1` branch to upstream's master branch. 
+
+# Pull Request
+
+The pull requests you send will become your portfolio, so make sure when you read your pull request in 5 years, or if a recruiter / engineer who did not work on the project looks at your pull request, there is enough description or screenshots to help them understand what your code does.
+
+To see an example of a well written Pull Request, click on [any of Anthony's Pull Requests](https://github.com/garageScript/c0d3-app/pulls?q=is%3Amerged+author%3Aanthonykhoa+is%3Aclosed+) 
