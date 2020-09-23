@@ -5,14 +5,17 @@ Vim config
 # SYSTEM INFO
 * For OSX users:
   * Make sure you are using [iterm2](https://iterm2.com/). This terminal supports true colors, which renders the UI more clearly and is better for your eyes. The default mac terminal does not support true colors.
-* Older vim: Need to update vim?
+* Update vim
   * `sudo add-apt-repository ppa:jonathonf/vim`
   * `sudo apt update`
   * `sudo apt install vim`
 * Make sure you have the following programs installed:
   * [ripgrep](https://github.com/BurntSushi/ripgrep) - used for fast searching
-    * Should [install rust first](https://www.rust-lang.org/tools/install) to get the lastest version of ripgrep via `cargo install ripgrep`
-    * Also needs `sudo apt install build-essential` to avoid `linker cc` errors during installation.
+    * Method 1: `sudo apt-get install ripgrep` - This installs `rg` for all users (YAY!)
+      * Run `lsb_release -a` to see what ubuntu version you are on.
+    * Method 2: Should [install rust first](https://www.rust-lang.org/tools/install) to get the lastest version of ripgrep via `cargo install ripgrep`
+      * Also needs `sudo apt install build-essential` to avoid `linker cc` errors during installation.
+      * This only installs `rg` in your userspace, so no other users will have this command.
 * Install NodeJS. 
   * Pro tip: Install nodejs as root directly, don't install `nvm` on root user.
   * Ubuntu Sudo: `curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -`
