@@ -8,3 +8,6 @@
 # Tutorials
 * [How to setup a server that sends emails using sendmail](https://github.com/garageScript/curriculum/issues/353)
 * [How HTTPS works](https://howhttps.works/) - (external)
+
+# Others
+* [Computer Setup](https://github.com/garageScript/curriculum/wiki/Computer-Setup) - List of applications that are useful to install
