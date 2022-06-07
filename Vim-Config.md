@@ -1,52 +1,3 @@
-# Intro
-
-Vim config
-
-# SYSTEM INFO
-* For OSX users:
-  * Make sure you are using [iterm2](https://iterm2.com/). This terminal supports true colors, which renders the UI more clearly and is better for your eyes. The default mac terminal does not support true colors.
-* Make sure you are using vim version > `8.2`. You should see vim version when you open vim. If not, you need to upgrade:
-  * `sudo add-apt-repository ppa:jonathonf/vim`
-  * `sudo apt update`
-  * `sudo apt install vim`
-* Make sure you have the following programs installed:
-  * [ripgrep](https://github.com/BurntSushi/ripgrep) - used for fast searching
-    * Method 1: `sudo apt-get install ripgrep` - This installs `rg` for all users (YAY!)
-      * Run `lsb_release -a` to see what ubuntu version you are on.
-    * Method 2: Should [install rust first](https://www.rust-lang.org/tools/install) to get the lastest version of ripgrep via `cargo install ripgrep`
-      * Also needs `sudo apt install build-essential` to avoid `linker cc` errors during installation.
-      * This only installs `rg` in your userspace, so no other users will have this command.
-* Install NodeJS. 
-    * Using NVM: Install [nvm](https://github.com/nvm-sh/nvm) then run `nvm i 18` (replace 18 with major version)
-    * Ubuntu [Direct NodeJS Installation](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructions)
-# Steps
-1. Install [vim plug](https://github.com/junegunn/vim-plug)
-2. Open `~/.vimrc` file. Set paste mode `:set paste`
-2. Copy / paste the config below to `~/.vimrc`
-3. Save `:w`
-3. Reload your new configs by running `:source ~/.vimrc` (alternatively, close and reopen vim)
-4. Run `:PlugInstall`
-5. Run `:CocInstall coc-tsserver coc-json coc-html coc-css`
-6. Run `:CocInstall coc-eslint coc-prettier`
-7. Copy the config below to `~/.vim/coc-settings.json`
-8. Close vim and reopen!
-
-# Important Disclaimers
-* `leader` key is set to `,` and only usable in normal mode.
-* Paste toggle is set to `CTRL-Z`. To paste content without auto indent, type `ctrl-z` to go into paste mode. After pasting, type `ctrl-z` again to go back to nopaste (default) mode.
-* Jumping between windows - No need a `CTRL-w` prefix. Just `CTRL-h` to go to left window, `jkl` for the other directions.
-* There are no `swp` files. Make sure you `commit` your code frequently (as you should be doing)
-
-# Common usage
-* Emmet Plugin
-  * Type `h1`. To autocomplete the tag, type `ctrl-Y,` (control y and then ,).
-* Leader F - `ctrl-p` to open up file search to navigate between files quickly
-  * `ctrl-v` to vertical split the search result
-
---- 
-
-`~/.vimrc`
-```
 " Specify a directory for plugins
 " - For Neovim: stdpath('data') . '/plugged'
 " - Avoid using standard Vim directory names like 'plugin'
@@ -147,8 +98,9 @@ endfunction
 
 " --- start --- ctrlp Settings to search for files using ripgrep if available
 " https://github.com/BurntSushi/ripgrep
+" Exclude directories: https://github.com/BurntSushi/ripgrep/issues/839
 if executable('rg')
-  let g:ctrlp_user_command = 'rg %s --files --hidden --color=never --glob=!locales/*'
+  let g:ctrlp_user_command = "rg %s --files --hidden --color=never --glob='!{**/node_modules/*,**/.git/*}'"
 endif
 
 " Files to ignore
@@ -196,19 +148,3 @@ set noswapfile      " No swap files
 " enable incremental search in vim
 set incsearch
 set hlsearch " Highlight all search results
-```
-
-`~/.vim/coc-settings.json`
-```
-{
-  "coc.preferences.formatOnSaveFiletypes": [
-    "javascript",
-    "javascriptreact",
-    "typescript",
-    "typescriptreact"
-  ],
-  "tsserver.formatOnType": true,
-  "coc.preferences.formatOnType": true,
-  "javascript.validate.enable": false
-}
-```
