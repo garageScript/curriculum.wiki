@@ -147,8 +147,9 @@ endfunction
 
 " --- start --- ctrlp Settings to search for files using ripgrep if available
 " https://github.com/BurntSushi/ripgrep
+" Exclude directories: https://github.com/BurntSushi/ripgrep/issues/839
 if executable('rg')
-  let g:ctrlp_user_command = 'rg %s --files --hidden --color=never --glob=!locales/*'
+  let g:ctrlp_user_command = "rg %s --files --hidden --color=never --glob='!{**/node_modules/*,**/.git/*}'"
 endif
 
 " Files to ignore
