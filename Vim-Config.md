@@ -5,7 +5,7 @@ Vim config
 # SYSTEM INFO
 * For OSX users:
   * Make sure you are using [iterm2](https://iterm2.com/). This terminal supports true colors, which renders the UI more clearly and is better for your eyes. The default mac terminal does not support true colors.
-* Update vim
+* Make sure you are using vim version > `8.2`. You should see vim version when you open vim. If not, you need to upgrade:
   * `sudo add-apt-repository ppa:jonathonf/vim`
   * `sudo apt update`
   * `sudo apt install vim`
