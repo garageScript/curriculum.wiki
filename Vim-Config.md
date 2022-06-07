@@ -23,7 +23,8 @@ Vim config
 1. Install [vim plug](https://github.com/junegunn/vim-plug)
 2. Open `~/.vimrc` file. Set paste mode `:set paste`
 2. Copy / paste the config below to `~/.vimrc`
-3. Reload your new configs by running `:source ~/.vimrc` 
+3. Save `:w`
+3. Reload your new configs by running `:source ~/.vimrc` (alternatively, close and reopen vim)
 4. Run `:PlugInstall`
 5. Run `:CocInstall coc-tsserver coc-json coc-html coc-css`
 6. Run `:CocInstall coc-eslint coc-prettier`
