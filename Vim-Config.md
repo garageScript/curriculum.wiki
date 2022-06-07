@@ -17,10 +17,8 @@ Vim config
       * Also needs `sudo apt install build-essential` to avoid `linker cc` errors during installation.
       * This only installs `rg` in your userspace, so no other users will have this command.
 * Install NodeJS. 
-  * Pro tip: Install nodejs as root directly, don't install `nvm` on root user.
-  * Ubuntu Sudo: `curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -`
-  * All else: Install [nvm](https://github.com/nvm-sh/nvm) then run `nvm i 14` (replace 14 with major version)
-    * replace `setup_14` with current major version 
+    * Using NVM: Install [nvm](https://github.com/nvm-sh/nvm) then run `nvm i 18` (replace 18 with major version)
+    * Ubuntu [Direct NodeJS Installation](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructions)
 # Steps
 1. Install [vim plug](https://github.com/junegunn/vim-plug)
 2. Open `~/.vimrc` file. Set paste mode `:set paste`
