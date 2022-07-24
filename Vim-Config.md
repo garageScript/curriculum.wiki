@@ -162,6 +162,9 @@ set wildignore+=*\\tmp\\*,*.swp,*.zip,*.exe  " Windows
 " ------------------------------------------------------
 " ------------------------------------------------------
 
+" Smart case for search: https://stackoverflow.com/questions/2287440/how-to-do-case-insensitive-search-in-vim
+set ignorecase " Vim and Vrapper requires this to be set before smartcase has any effect: https://github.com/vrapper/vrapper/issues/620
+set smartcase
 
 " Show linenumber
 set number
