@@ -134,9 +134,6 @@ set cindent         "Like smartindent, but stricter and more customisable
 " change the mapleader from \ to ,
 let mapleader=","
 
-" Key for toggling paste
-set pastetoggle=<c-z>
-
 " Allow you to scroll using mouse scroll wheel
 set mouse=a
 
