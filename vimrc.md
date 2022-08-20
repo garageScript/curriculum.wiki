@@ -1,3 +1,4 @@
+```
 " Specify a directory for plugins
 " - For Neovim: stdpath('data') . '/plugged'
 " - Avoid using standard Vim directory names like 'plugin'
@@ -151,3 +152,4 @@ set noswapfile      " No swap files
 " enable incremental search in vim
 set incsearch
 set hlsearch " Highlight all search results
+```
