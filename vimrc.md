@@ -152,4 +152,19 @@ set noswapfile      " No swap files
 " enable incremental search in vim
 set incsearch
 set hlsearch " Highlight all search results
+
+" Source - https://github.com/ryanpcmcquen/fix-vim-pasting/blob/master/plugin/fix-vim-pasting.vim
+" Auto-set paste mode when pasting. Works on OSX & Linux with and without tmux
+
+let &t_SI .= "\<Esc>[?2004h"
+let &t_EI .= "\<Esc>[?2004l"
+
+inoremap <special> <expr> <Esc>[200~ XTermPasteBegin()
+
+function! XTermPasteBegin()
+    set pastetoggle=<Esc>[201~
+    set paste
+    return ""
+endfunction
+" end of pasting code block
 ```
