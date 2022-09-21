@@ -20,6 +20,8 @@ Plug 'rdnetto/YCM-Generator', { 'branch': 'stable' }
 
 " Plugin outside ~/.vim/plugged with post-update hook
 Plug 'junegunn/fzf', { 'dir': '~/.fzf', 'do': './install --all' }
+Plug 'junegunn/fzf.vim' " Gives adds editor commands like :Files
+" Command list: https://github.com/junegunn/fzf.vim#commands
 
 " Unmanaged plugin (manually installed and updated)
 Plug '~/my-prototype-plugin'
@@ -47,6 +49,24 @@ Plug 'joshdick/onedark.vim'
 
 " Initialize plugin system
 call plug#end()
+
+" ------------------------------------------------------
+" ------------------------------------------------------
+" ------------------------------------------------------
+" ---------------- Initialization ------------
+
+" change the mapleader from \ to ,
+let mapleader=","
+
+" Source Vim configuration file and install plugins
+" https://pragmaticpineapple.com/improving-vim-workflow-with-fzf/
+nnoremap <silent><leader>1 :source ~/.vimrc \| :PlugInstall<CR>
+
+" ---------------- End Of Initialization ------------
+" ------------------------------------------------------
+" ------------------------------------------------------
+" ------------------------------------------------------
+
 
 " ------------------------------------------------------
 " ------------------------------------------------------
@@ -99,9 +119,8 @@ endfunction
 
 " --- start --- ctrlp Settings to search for files using ripgrep if available
 " https://github.com/BurntSushi/ripgrep
-" Exclude directories: https://github.com/BurntSushi/ripgrep/issues/839
 if executable('rg')
-  let g:ctrlp_user_command = "rg %s --files --hidden --color=never --glob='!{**/node_modules/*,**/.git/*}'"
+  let g:ctrlp_user_command = 'rg %s --files --hidden --color=never --glob=!locales/*'
 endif
 
 " Files to ignore
@@ -114,9 +133,6 @@ set wildignore+=*\\tmp\\*,*.swp,*.zip,*.exe  " Windows
 " ------------------------------------------------------
 " ------------------------------------------------------
 
-" Smart case for search: https://stackoverflow.com/questions/2287440/how-to-do-case-insensitive-search-in-vim
-set ignorecase " Vim and Vrapper requires this to be set before smartcase has any effect: https://github.com/vrapper/vrapper/issues/620
-set smartcase
 
 " Show linenumber
 set number
@@ -130,9 +146,6 @@ set autoindent      "Keep indentation from previous line
 set smartindent     "Automatically inserts indentation in some cases
 set cindent         "Like smartindent, but stricter and more customisable
 " --- end --- Tabs vs spaces
-
-" change the mapleader from \ to ,
-let mapleader=","
 
 " Allow you to scroll using mouse scroll wheel
 set mouse=a
