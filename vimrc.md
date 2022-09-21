@@ -190,7 +190,6 @@ set hlsearch " Highlight all search results
 " Source - https://github.com/ryanpcmcquen/fix-vim-pasting/blob/master/plugin/fix-vim-pasting.vim
 " Because Vim doesn't like
 " pasting that works.
-
 let &t_SI .= "\<Esc>[?2004h"
 let &t_EI .= "\<Esc>[?2004l"
 
@@ -201,4 +200,5 @@ function! XTermPasteBegin()
     set paste
     return ""
 endfunction
+" end of pasting code block
 ```
