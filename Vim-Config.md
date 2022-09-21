@@ -65,3 +65,6 @@ You want to configure `fzf` to use [ripgrep](https://github.com/BurntSushi/ripgr
   "javascript.validate.enable": false
 }
 ```
+
+# Learnings
+* Watch [this video about fzf](https://www.youtube.com/watch?v=qgG5Jhi_Els) in it's entirety!
