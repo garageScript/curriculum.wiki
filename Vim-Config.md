@@ -19,6 +19,8 @@ Vim config
 * Install NodeJS. 
     * Using NVM: Install [nvm](https://github.com/nvm-sh/nvm) then run `nvm i 18` (replace 18 with major version)
     * Ubuntu [Direct NodeJS Installation](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructions)
+* Install [bat](https://github.com/sharkdp/bat#from-source) for fzf preview with syntax highlighting. `cargo install --locked bat`
+
 # Steps
 1. Install [vim plug](https://github.com/junegunn/vim-plug)
 2. Open `~/.vimrc` file. Set paste mode `:set paste`
