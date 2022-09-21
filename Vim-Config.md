@@ -31,6 +31,10 @@ Vim config
 7. Copy the config below to `~/.vim/coc-settings.json`
 8. Close vim and reopen!
 
+## Post-setup
+1. `export FZF_DEFAULT_COMMAND="rg --files --hidden"` - After installing vim plugins, [fzf](https://github.com/junegunn/fzf) would be automatically installed.
+You want to configure `fzf` to use [ripgrep](https://github.com/BurntSushi/ripgrep) so it automatically follows your `.gitignore` files. 
+
 # Important Disclaimers
 * `leader` key is set to `,` and only usable in normal mode.
 * Paste toggle is set to `CTRL-Z`. To paste content without auto indent, type `ctrl-z` to go into paste mode. After pasting, type `ctrl-z` again to go back to nopaste (default) mode.
