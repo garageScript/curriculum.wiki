@@ -15,7 +15,7 @@ Plug 'https://github.com/junegunn/vim-github-dashboard.git'
 " On-demand loading
 Plug 'scrooloose/nerdtree', { 'on':  'NERDTreeToggle' }
 
-" Using a non-master branch
+" Using a non-master branch. This is used for autocomplete
 Plug 'rdnetto/YCM-Generator', { 'branch': 'stable' }
 
 " Plugin outside ~/.vim/plugged with post-update hook
@@ -24,7 +24,7 @@ Plug 'junegunn/fzf.vim' " Gives adds editor commands like :Files
 " Command list: https://github.com/junegunn/fzf.vim#commands
 
 " Unmanaged plugin (manually installed and updated)
-Plug '~/my-prototype-plugin'
+" Plug '~/my-prototype-plugin'
 
 " For JS Development
 Plug 'pangloss/vim-javascript'
@@ -33,7 +33,6 @@ Plug 'peitalin/vim-jsx-typescript'
 Plug 'styled-components/vim-styled-components', { 'branch': 'main' }
 Plug 'jparise/vim-graphql'
 Plug 'mattn/emmet-vim'
-Plug 'ctrlpvim/ctrlp.vim'
 
 " COC
 " Use release branch (recommend)
@@ -44,8 +43,16 @@ Plug 'neoclide/coc.nvim', {'branch': 'release'}
 " :CocInstall coc-eslint coc-prettier
 
 " Color themes
-Plug 'itchyny/lightline.vim'
 Plug 'joshdick/onedark.vim'
+
+Plug 'vim-airline/vim-airline'
+Plug 'vim-airline/vim-airline-themes'
+
+" Git - http://vimcasts.org/episodes/fugitive-vim---a-complement-to-command-line-git/
+Plug 'tpope/vim-fugitive'
+
+" https://github.com/airblade/vim-gitgutter
+Plug 'airblade/vim-gitgutter'
 
 " Initialize plugin system
 call plug#end()
@@ -117,22 +124,38 @@ endfunction
 " <tab> could be remapped by another plugin, use :verbose imap <tab> to check if it's mapped as expected.
 " --- end --- COC Settings
 
-" --- start --- ctrlp Settings to search for files using ripgrep if available
-" https://github.com/BurntSushi/ripgrep
-if executable('rg')
-  let g:ctrlp_user_command = 'rg %s --files --hidden --color=never --glob=!locales/*'
-endif
+" --- start --- fzf Settings
+nnoremap <C-p> :Files<Cr>
+nnoremap <silent><leader>l :Buffers<CR>
+nnoremap <Leader>s :Rg<cr>
+nnoremap <Leader><C-s> :GFiles?<CR>
 
-" Files to ignore
-set wildignore+=*/tmp/*,*.so,*.swp,*.zip     " Linux/MacOSX
-set wildignore+=*\\tmp\\*,*.swp,*.zip,*.exe  " Windows
-" --- end --- ctrlp Settings
+let g:fzf_layout = { 'down':  '40%'} " Othwise this will float in the center
 
+" rg command cuts off file name, this disables preview
+" Other options: https://github.com/junegunn/fzf.vim/issues/1051#issuecomment-647017856
+command! -bang -nargs=* Rg
+  \ call fzf#vim#grep(
+  \   "rg --column --no-heading --color always --line-number --smart-case -- ".shellescape(<q-args>), 1,
+  \   fzf#vim#with_preview('right:hidden', 'ctrl-/'), <bang>0)
+" rg --pretty preserves output even when piping to another program (like vim).
+" But throws error
+" --- end ---
+
+" --- start --- Airline
+"  https://github.com/vim-airline/vim-airline-themes#vim-airline-themes--
+let g:airline_theme='simple'
+" View more themes: https://github.com/vim-airline/vim-airline-themes/issues/1
+" --- end ---
 " ---------------- END PLUGIN RELATED SECTION ------------
 " ------------------------------------------------------
 " ------------------------------------------------------
 " ------------------------------------------------------
+"
 
+" Smart case for search: https://stackoverflow.com/questions/2287440/how-to-do-case-insensitive-search-in-vim
+set ignorecase " Vim and Vrapper requires this to be set before smartcase has any effect: https://github.com/vrapper/vrapper/issues/620
+set smartcase
 
 " Show linenumber
 set number
@@ -163,8 +186,10 @@ set noswapfile      " No swap files
 set incsearch
 set hlsearch " Highlight all search results
 
+
 " Source - https://github.com/ryanpcmcquen/fix-vim-pasting/blob/master/plugin/fix-vim-pasting.vim
-" Auto-set paste mode when pasting. Works on OSX & Linux with and without tmux
+" Because Vim doesn't like
+" pasting that works.
 
 let &t_SI .= "\<Esc>[?2004h"
 let &t_EI .= "\<Esc>[?2004l"
@@ -176,5 +201,4 @@ function! XTermPasteBegin()
     set paste
     return ""
 endfunction
-" end of pasting code block
 ```
