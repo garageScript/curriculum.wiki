@@ -32,7 +32,8 @@ Vim config
 8. Close vim and reopen!
 
 ## Post-setup
-1. `export FZF_DEFAULT_COMMAND="rg --files --hidden"` - After installing vim plugins, [fzf](https://github.com/junegunn/fzf) would be automatically installed.
+1. Add `export FZF_DEFAULT_COMMAND="rg --files --hidden"` to `~/.bashrc` or `~/.zshrc` depending on which shell you are using (`echo $0` will tell you).  
+After installing vim plugins, [fzf](https://github.com/junegunn/fzf) would be automatically installed.
 You want to configure `fzf` to use [ripgrep](https://github.com/BurntSushi/ripgrep) so it automatically follows your `.gitignore` files. 
 
 # Important Disclaimers
@@ -46,6 +47,7 @@ You want to configure `fzf` to use [ripgrep](https://github.com/BurntSushi/ripgr
   * Type `h1`. To autocomplete the tag, type `ctrl-Y,` (control y and then ,).
 * Leader F - `ctrl-p` to open up file search to navigate between files quickly
   * `ctrl-v` to vertical split the search result
+* `,1` to refresh your vimrc and install plugin. No need to open and close!
 
 --- 
 
