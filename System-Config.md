@@ -11,6 +11,8 @@ Adds your info, sets a global `.gitignore`, and alias.
   name = ...
 [color]
   ui = auto
+[pull]
+  rebase = true
 [core]
   excludesfile = ~/.gitignore
 [alias]
