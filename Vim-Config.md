@@ -40,7 +40,6 @@ You want to configure `fzf` to use [ripgrep](https://github.com/BurntSushi/ripgr
 
 # Important Disclaimers
 * `leader` key is set to `,` and only usable in normal mode.
-* Paste toggle is set to `CTRL-Z`. To paste content without auto indent, type `ctrl-z` to go into paste mode. After pasting, type `ctrl-z` again to go back to nopaste (default) mode.
 * Jumping between windows - No need a `CTRL-w` prefix. Just `CTRL-h` to go to left window, `jkl` for the other directions.
 * There are no `swp` files. Make sure you `commit` your code frequently (as you should be doing)
 
