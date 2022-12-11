@@ -57,3 +57,7 @@ After that, install:
 `git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm`
 
 Then source: `tmux source ~/.tmux.conf`
+
+# profile
+
+* [zshrc](https://github.com/garageScript/curriculum/wiki/zshrc)
