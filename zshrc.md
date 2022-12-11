@@ -1,6 +1,10 @@
 Bash scripts
 
 ```
+# Productivity Alias
+alias .="ls"
+alias ..="cd .."
+alias tls="tmux ls"
 
 # https://ostechnix.com/bash-tips-how-to-cd-and-ls-in-one-command/
 # ld path will run cd and ls
