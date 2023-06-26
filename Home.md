@@ -5,13 +5,13 @@ This wiki page contains information about your learning journey.
 # Overview
 First you go through our bootcamp that has 7 lessons, JS0-JS6. After you complete these lessons, you would be invited into the engineering team, where you get to contribute to any of our existing production applications or propose a new one. 
 
-* [JS0](https://www.c0d3.com/curriculum/5) - Covers foundations of JavaScript (primitive data types and functions), basics of `git` used for submitting challenges.
-* [JS1](https://www.c0d3.com/curriculum/2) - Introduces you to HTML and JavaScript to build simple interactive websites. Dives into loops using recursion.
-* [JS2](https://www.c0d3.com/curriculum/1) - Dives deeper into building more complex interactive websites with loops (learned from previous lesson). This lesson also teaches you Arrays and how it works.
-* [JS3](https://www.c0d3.com/curriculum/4) - Dives deeper into building more complex interactive websites with Arrays. This lesson also teaches you Objects and how it works.
-* [JS4](https://www.c0d3.com/curriculum/24) - Combines everything learned in previous lessons to build complex interactive applications without any libraries. This lesson also teaches you how to use class objects to build abstractions to make complex applications simpler. This is the last lesson that touches on any technical foundations.
-* [JS5](https://www.c0d3.com/curriculum/3) - Covers full stack application concepts and challenges you to build complex full stack applications with job processing, data storage, and databases.
-* [JS6](https://www.c0d3.com/curriculum/29) - Covers common libraries that are used in production (React, GraphQL, Socketio). In this lesson, to simulate lack of information around the workplace, information is intentionally scarce and engineering team expects you to ask questions to navigate around this lesson. If you do not wish to join the engineering team, you could simply ask for a link to the lesson doc. 
+* [JS0](https://www.c0d3.com/curriculum/js0) - Covers foundations of JavaScript (primitive data types and functions), basics of `git` used for submitting challenges.
+* [JS1](https://www.c0d3.com/curriculum/js1) - Introduces you to HTML and JavaScript to build simple interactive websites. Dives into loops using recursion.
+* [JS2](https://www.c0d3.com/curriculum/js2) - Dives deeper into building more complex interactive websites with loops (learned from previous lesson). This lesson also teaches you Arrays and how it works.
+* [JS3](https://www.c0d3.com/curriculum/js3) - Dives deeper into building more complex interactive websites with Arrays. This lesson also teaches you Objects and how it works.
+* [JS4](https://www.c0d3.com/curriculum/js4) - Combines everything learned in previous lessons to build complex interactive applications without any libraries. This lesson also teaches you how to use class objects to build abstractions to make complex applications simpler. This is the last lesson that touches on any technical foundations.
+* [JS5](https://www.c0d3.com/curriculum/js5) - Covers full stack application concepts and challenges you to build complex full stack applications with job processing, data storage, and databases.
+* [JS6](https://www.c0d3.com/curriculum/js6) - Covers common libraries that are used in production (React, GraphQL, Socketio). In this lesson, to simulate lack of information around the workplace, information is intentionally scarce and engineering team expects you to ask questions to navigate around this lesson. If you do not wish to join the engineering team, you could simply ask for a link to the lesson doc. 
 
 # Products
 Here are the products that students have built in the past:
