@@ -1,6 +1,3 @@
-# Mentor
-* [JS 0](https://github.com/garageScript/curriculum/wiki/JS-0---Foundations)
-
 # System Setup
 * [System Setup](https://github.com/garageScript/curriculum/wiki/System-Config) - Includes `git`, `bash` etc.
 * [VIM Config](https://github.com/garageScript/curriculum/wiki/Vim-Config)
