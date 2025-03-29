@@ -23,10 +23,10 @@ Vim config
 
 # Steps
 1. Install [vim plug](https://github.com/junegunn/vim-plug)
-2. Open `~/.vimrc` file. Set paste mode `:set paste`
-2. Copy / paste [our vimrc config](https://github.com/garageScript/curriculum/wiki/vimrc) into your `~/.vimrc` file.
+2. Open `~/.vimrc` file, or (`~/.config/nvim/init.vim`). Set paste mode `:set paste`
+2. Copy / paste [our vimrc config](https://github.com/garageScript/curriculum/wiki/vimrc) into your `~/.vimrc` or (`~/.config/nvim/init.vim`) file.
 3. Save `:w`
-3. Reload your new configs by running `:source ~/.vimrc` (alternatively, close and reopen vim)
+3. Reload your new configs by running `:source ~/.vimrc` (alternatively, close and reopen vim). Or paste into `~/.config/nvim/init.vim`
 4. Run `:PlugInstall`
 5. Run `:CocInstall coc-tsserver coc-json coc-html coc-css`
 6. Run `:CocInstall coc-eslint coc-prettier`
