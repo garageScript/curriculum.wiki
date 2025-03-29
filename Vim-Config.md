@@ -52,7 +52,7 @@ You want to configure `fzf` to use [ripgrep](https://github.com/BurntSushi/ripgr
 
 --- 
 
-`~/.vim/coc-settings.json`
+`~/.vim/coc-settings.json` or `~/.config/nvim/coc-settings.json`
 ```
 {
   "coc.preferences.formatOnSaveFiletypes": [
