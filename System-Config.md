@@ -58,6 +58,8 @@ After that, install:
 
 Then source: `tmux source ~/.tmux.conf`
 
+Then install inside a tmux session: `Ctrl b I` - make sure its shift + I
+
 # profile
 
 * [zshrc](https://github.com/garageScript/curriculum/wiki/zshrc)
